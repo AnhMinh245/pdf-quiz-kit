@@ -1,0 +1,3 @@
+# Optional: Vision LLM OCR backends (for heavy glare, diagrams, complex tables)
+google-genai>=1.0.0
+openai>=1.50.0

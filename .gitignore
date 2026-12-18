@@ -1,0 +1,14 @@
+# Runtime artifacts (auto-generated per project)
+.venv/
+__pycache__/
+core/__pycache__/
+index.db
+index.db-wal
+index.db-shm
+cache/
+previews/
+*.pyc
+config.json
+extracted/
+*.xlsx
+*.csv

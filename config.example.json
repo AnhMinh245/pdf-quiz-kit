@@ -1,0 +1,28 @@
+{
+  "project_name": "",
+  "pdf_dirs": ["."],
+  "recursive": false,
+  "exclude_dirs": ["doc_kit", ".git", ".venv", "__pycache__", "node_modules"],
+  "alias_rules": {
+    "training material": "training",
+    "lab guide": "lab",
+    "version instructions": "version",
+    "user guide": "guide",
+    "reference": "ref"
+  },
+  "extra_stopwords": [],
+  "ocr": {
+    "domain_context": "technical documentation or exam questions",
+    "default_engine": "auto",
+    "default_lang": "en-US",
+    "default_output": "extracted",
+    "term_fixes": [
+      ["\\b(RP[O0]|RT[O0])\\s*=\\s*[Oo]\\b", "RPO = 0", false]
+    ]
+  },
+  "qa": {
+    "questions_file": "extracted/questions.txt",
+    "answers_file": "extracted/answers.txt",
+    "excel_output": ""
+  }
+}
